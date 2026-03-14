@@ -1,0 +1,312 @@
+{
+  "startedAt": 1773460841577,
+  "finishedAt": 1773460860625,
+  "items": [
+    {
+      "id": 1,
+      "name": "Адмиралтейский",
+      "updatedAt": 1773460841781,
+      "data": {
+        "time": 1773460800,
+        "interval": 3600,
+        "european_aqi": 40,
+        "us_aqi": 67,
+        "pm10": 27.6,
+        "pm2_5": 19.6,
+        "carbon_monoxide": 252,
+        "nitrogen_dioxide": 33.2,
+        "sulphur_dioxide": 13.2,
+        "ozone": 36
+      }
+    },
+    {
+      "id": 2,
+      "name": "Василеостровский",
+      "updatedAt": 1773460842831,
+      "data": {
+        "time": 1773460800,
+        "interval": 3600,
+        "european_aqi": 33,
+        "us_aqi": 59,
+        "pm10": 26.4,
+        "pm2_5": 17.5,
+        "carbon_monoxide": 254,
+        "nitrogen_dioxide": 29,
+        "sulphur_dioxide": 9.5,
+        "ozone": 43
+      }
+    },
+    {
+      "id": 3,
+      "name": "Выборгский",
+      "updatedAt": 1773460843880,
+      "data": {
+        "time": 1773460800,
+        "interval": 3600,
+        "european_aqi": 37,
+        "us_aqi": 64,
+        "pm10": 28.5,
+        "pm2_5": 19.8,
+        "carbon_monoxide": 256,
+        "nitrogen_dioxide": 35.6,
+        "sulphur_dioxide": 12.7,
+        "ozone": 44
+      }
+    },
+    {
+      "id": 4,
+      "name": "Калининский",
+      "updatedAt": 1773460844930,
+      "data": {
+        "time": 1773460800,
+        "interval": 3600,
+        "european_aqi": 27,
+        "us_aqi": 53,
+        "pm10": 24.9,
+        "pm2_5": 16.9,
+        "carbon_monoxide": 210,
+        "nitrogen_dioxide": 15,
+        "sulphur_dioxide": 6.7,
+        "ozone": 53
+      }
+    },
+    {
+      "id": 5,
+      "name": "Кировский",
+      "updatedAt": 1773460845980,
+      "data": {
+        "time": 1773460800,
+        "interval": 3600,
+        "european_aqi": 24,
+        "us_aqi": 49,
+        "pm10": 21.8,
+        "pm2_5": 15.5,
+        "carbon_monoxide": 206,
+        "nitrogen_dioxide": 10.6,
+        "sulphur_dioxide": 4.1,
+        "ozone": 54
+      }
+    },
+    {
+      "id": 6,
+      "name": "Колпинский",
+      "updatedAt": 1773460847030,
+      "data": {
+        "time": 1773460800,
+        "interval": 3600,
+        "european_aqi": 26,
+        "us_aqi": 52,
+        "pm10": 20.5,
+        "pm2_5": 16.1,
+        "carbon_monoxide": 183,
+        "nitrogen_dioxide": 4.5,
+        "sulphur_dioxide": 3.4,
+        "ozone": 60
+      }
+    },
+    {
+      "id": 7,
+      "name": "Красногвардейский",
+      "updatedAt": 1773460848079,
+      "data": {
+        "time": 1773460800,
+        "interval": 3600,
+        "european_aqi": 25,
+        "us_aqi": 51,
+        "pm10": 19.2,
+        "pm2_5": 14.8,
+        "carbon_monoxide": 190,
+        "nitrogen_dioxide": 9.4,
+        "sulphur_dioxide": 3.6,
+        "ozone": 55
+      }
+    },
+    {
+      "id": 8,
+      "name": "Красносельский",
+      "updatedAt": 1773460849129,
+      "data": {
+        "time": 1773460800,
+        "interval": 3600,
+        "european_aqi": 24,
+        "us_aqi": 41,
+        "pm10": 18.9,
+        "pm2_5": 14.3,
+        "carbon_monoxide": 183,
+        "nitrogen_dioxide": 2.5,
+        "sulphur_dioxide": 1.9,
+        "ozone": 61
+      }
+    },
+    {
+      "id": 9,
+      "name": "Кронштадтский",
+      "updatedAt": 1773460850178,
+      "data": {
+        "time": 1773460800,
+        "interval": 3600,
+        "european_aqi": 27,
+        "us_aqi": 35,
+        "pm10": 21.4,
+        "pm2_5": 14.7,
+        "carbon_monoxide": 179,
+        "nitrogen_dioxide": 3.5,
+        "sulphur_dioxide": 1.6,
+        "ozone": 67
+      }
+    },
+    {
+      "id": 10,
+      "name": "Курортный",
+      "updatedAt": 1773460851227,
+      "data": {
+        "time": 1773460800,
+        "interval": 3600,
+        "european_aqi": 26,
+        "us_aqi": 36,
+        "pm10": 21.9,
+        "pm2_5": 15,
+        "carbon_monoxide": 179,
+        "nitrogen_dioxide": 4.1,
+        "sulphur_dioxide": 2.3,
+        "ozone": 65
+      }
+    },
+    {
+      "id": 11,
+      "name": "Московский",
+      "updatedAt": 1773460852276,
+      "data": {
+        "time": 1773460800,
+        "interval": 3600,
+        "european_aqi": 28,
+        "us_aqi": 55,
+        "pm10": 23,
+        "pm2_5": 16.3,
+        "carbon_monoxide": 214,
+        "nitrogen_dioxide": 12.9,
+        "sulphur_dioxide": 6.8,
+        "ozone": 51
+      }
+    },
+    {
+      "id": 12,
+      "name": "Невский",
+      "updatedAt": 1773460853325,
+      "data": {
+        "time": 1773460800,
+        "interval": 3600,
+        "european_aqi": 24,
+        "us_aqi": 50,
+        "pm10": 18.4,
+        "pm2_5": 14.1,
+        "carbon_monoxide": 194,
+        "nitrogen_dioxide": 8.7,
+        "sulphur_dioxide": 3.9,
+        "ozone": 56
+      }
+    },
+    {
+      "id": 13,
+      "name": "Петроградский",
+      "updatedAt": 1773460854374,
+      "data": {
+        "time": 1773460800,
+        "interval": 3600,
+        "european_aqi": 26,
+        "us_aqi": 53,
+        "pm10": 26.2,
+        "pm2_5": 17.5,
+        "carbon_monoxide": 223,
+        "nitrogen_dioxide": 21,
+        "sulphur_dioxide": 6.8,
+        "ozone": 52
+      }
+    },
+    {
+      "id": 14,
+      "name": "Петродворцовый",
+      "updatedAt": 1773460855425,
+      "data": {
+        "time": 1773460800,
+        "interval": 3600,
+        "european_aqi": 26,
+        "us_aqi": 36,
+        "pm10": 20.6,
+        "pm2_5": 14.6,
+        "carbon_monoxide": 180,
+        "nitrogen_dioxide": 3.5,
+        "sulphur_dioxide": 1.8,
+        "ozone": 65
+      }
+    },
+    {
+      "id": 15,
+      "name": "Приморский",
+      "updatedAt": 1773460856475,
+      "data": {
+        "time": 1773460800,
+        "interval": 3600,
+        "european_aqi": 24,
+        "us_aqi": 39,
+        "pm10": 23.5,
+        "pm2_5": 15.2,
+        "carbon_monoxide": 182,
+        "nitrogen_dioxide": 4.6,
+        "sulphur_dioxide": 2.7,
+        "ozone": 61
+      }
+    },
+    {
+      "id": 16,
+      "name": "Пушкинский",
+      "updatedAt": 1773460857525,
+      "data": {
+        "time": 1773460800,
+        "interval": 3600,
+        "european_aqi": 24,
+        "us_aqi": 45,
+        "pm10": 17.7,
+        "pm2_5": 13,
+        "carbon_monoxide": 189,
+        "nitrogen_dioxide": 4.2,
+        "sulphur_dioxide": 2.9,
+        "ozone": 59
+      }
+    },
+    {
+      "id": 17,
+      "name": "Фрунзенский",
+      "updatedAt": 1773460858574,
+      "data": {
+        "time": 1773460800,
+        "interval": 3600,
+        "european_aqi": 24,
+        "us_aqi": 49,
+        "pm10": 19.4,
+        "pm2_5": 14.3,
+        "carbon_monoxide": 202,
+        "nitrogen_dioxide": 8.7,
+        "sulphur_dioxide": 4.7,
+        "ozone": 55
+      }
+    },
+    {
+      "id": 18,
+      "name": "Центральный",
+      "updatedAt": 1773460859624,
+      "data": {
+        "time": 1773460800,
+        "interval": 3600,
+        "european_aqi": 33,
+        "us_aqi": 60,
+        "pm10": 24.1,
+        "pm2_5": 16.7,
+        "carbon_monoxide": 229,
+        "nitrogen_dioxide": 20.3,
+        "sulphur_dioxide": 10.3,
+        "ozone": 50
+      }
+    }
+  ]
+}
